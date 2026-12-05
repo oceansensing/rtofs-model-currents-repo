@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "cur-rtofs-useast",
+ "title": "RTOFS US East surface currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T20:25:39Z",
+ "updated": "2026-12-05T20:25:39Z",
+ "hour": "2026-12-05T18:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-05T18:00:00Z"
+ ],
+ "files": {
+  "cur-rtofs-useast.json": {
+   "bytes": 7195874,
+   "sha256": "3522383478bc6e19b9cf2b627c5502c43d37c02d216a8fce9d18ed2a418367eb"
+  },
+  "cur-rtofs-useast.v20261205T1200Z.json": {
+   "bytes": 7179271
+  },
+  "cur-rtofs-useast.v20261205T1800Z.json": {
+   "bytes": 7192660
+  },
+  "cur-rtofs-useast.v20261207T1800Z.json": {
+   "bytes": 7209116
+  }
+ }
+}
