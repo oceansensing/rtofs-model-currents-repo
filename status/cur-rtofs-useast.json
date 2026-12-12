@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "product": "cur-rtofs-useast",
+ "title": "RTOFS US East surface currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T14:33:46Z",
+ "updated": "2026-12-12T14:33:46Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-12T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "cur-rtofs-useast.json": {
+   "bytes": 7207795,
+   "sha256": "5c9438f94fc5e1ad0411d7867ecc01ec68b33f8c8e4f8debc9e5c4b5c75c978c"
+  },
+  "cur-rtofs-useast.v20261211T1200Z.r20261212T0000Z.json": {
+   "bytes": 7148347
+  },
+  "cur-rtofs-useast.v20261211T1800Z.r20261212T0000Z.json": {
+   "bytes": 7198294
+  },
+  "cur-rtofs-useast.v20261212T0000Z.r20261212T0000Z.json": {
+   "bytes": 7167872
+  },
+  "cur-rtofs-useast.v20261212T0600Z.r20261212T0000Z.json": {
+   "bytes": 7186596
+  },
+  "cur-rtofs-useast.v20261212T1200Z.json": {
+   "bytes": 7204549
+  },
+  "cur-rtofs-useast.v20261212T1800Z.json": {
+   "bytes": 7240778
+  },
+  "cur-rtofs-useast.v20261213T0000Z.json": {
+   "bytes": 7233872
+  },
+  "cur-rtofs-useast.v20261213T0600Z.json": {
+   "bytes": 7231597
+  },
+  "cur-rtofs-useast.v20261213T1200Z.json": {
+   "bytes": 7248702
+  },
+  "cur-rtofs-useast.v20261213T1800Z.json": {
+   "bytes": 7276289
+  },
+  "cur-rtofs-useast.v20261214T0000Z.json": {
+   "bytes": 7255838
+  },
+  "cur-rtofs-useast.v20261214T0600Z.json": {
+   "bytes": 7244054
+  },
+  "cur-rtofs-useast.v20261214T1200Z.json": {
+   "bytes": 7246155
+  }
+ }
+}
