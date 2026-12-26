@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "cur-rtofs-useast-nearbottom",
+ "title": "RTOFS US East near-bottom currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T20:26:29Z",
+ "began": "2026-12-26T20:26:04Z",
+ "updated": "2026-12-26T20:26:29Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "cur-rtofs-useast-nearbottom.json": {
+   "bytes": 6578051,
+   "sha256": "fcdf7ae68f6f14618b666277620583a03bee91a6f99c7ae94fd9f092a7473d63"
+  },
+  "cur-rtofs-useast-nearbottom.v20261226T1200Z.json": {
+   "bytes": 6579238
+  },
+  "cur-rtofs-useast-nearbottom.v20261226T1800Z.json": {
+   "bytes": 6574551
+  },
+  "cur-rtofs-useast-nearbottom.v20261228T1800Z.json": {
+   "bytes": 6555748
+  }
+ }
+}
