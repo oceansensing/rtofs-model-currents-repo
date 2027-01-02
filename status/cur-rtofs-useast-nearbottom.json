@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "product": "cur-rtofs-useast-nearbottom",
+ "title": "RTOFS US East near-bottom currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:29:23Z",
+ "began": "2027-01-02T14:27:17Z",
+ "updated": "2027-01-02T14:29:23Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "cur-rtofs-useast-nearbottom.json": {
+   "bytes": 6560306,
+   "sha256": "40b3c7a8c00175791587a2ad3e2b06b9e4636467f0cde157b86485665faf66ad"
+  },
+  "cur-rtofs-useast-nearbottom.v20270101T1200Z.r20270102T0000Z.json": {
+   "bytes": 6567807
+  },
+  "cur-rtofs-useast-nearbottom.v20270101T1800Z.r20270102T0000Z.json": {
+   "bytes": 6558026
+  },
+  "cur-rtofs-useast-nearbottom.v20270102T0000Z.r20270102T0000Z.json": {
+   "bytes": 6555059
+  },
+  "cur-rtofs-useast-nearbottom.v20270102T0600Z.r20270102T0000Z.json": {
+   "bytes": 6551775
+  },
+  "cur-rtofs-useast-nearbottom.v20270102T1200Z.json": {
+   "bytes": 6556774
+  },
+  "cur-rtofs-useast-nearbottom.v20270102T1800Z.json": {
+   "bytes": 6553270
+  },
+  "cur-rtofs-useast-nearbottom.v20270103T0000Z.json": {
+   "bytes": 6559048
+  },
+  "cur-rtofs-useast-nearbottom.v20270103T0600Z.json": {
+   "bytes": 6561627
+  },
+  "cur-rtofs-useast-nearbottom.v20270103T1200Z.json": {
+   "bytes": 6561129
+  },
+  "cur-rtofs-useast-nearbottom.v20270103T1800Z.json": {
+   "bytes": 6562941
+  },
+  "cur-rtofs-useast-nearbottom.v20270104T0000Z.json": {
+   "bytes": 6562378
+  },
+  "cur-rtofs-useast-nearbottom.v20270104T0600Z.json": {
+   "bytes": 6564713
+  },
+  "cur-rtofs-useast-nearbottom.v20270104T1200Z.json": {
+   "bytes": 6559275
+  }
+ }
+}

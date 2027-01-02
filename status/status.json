@@ -1,0 +1,58 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T14:29:23Z",
+ "mode": "full",
+ "run": {
+  "id": "53310252962",
+  "url": "https://github.com/oceansensing/rtofs-model-currents-repo/actions/runs/53310252962"
+ },
+ "schedule": {
+  "crons": [
+   "21 2,8,14,20 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "cur-rtofs-useast": {
+   "title": "RTOFS US East surface currents",
+   "roots": [
+    "cur-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:29:23Z",
+   "updated": "2027-01-02T14:29:23Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.49,
+   "nearestOffsetHours": 2.49
+  },
+  "cur-rtofs-useast-nearbottom": {
+   "title": "RTOFS US East near-bottom currents",
+   "roots": [
+    "cur-rtofs-useast-nearbottom.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:29:23Z",
+   "updated": "2027-01-02T14:29:23Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.49,
+   "nearestOffsetHours": 2.49
+  }
+ }
+}
